@@ -1,0 +1,48 @@
+name: Report a problem
+description: Something in Shedly didn't work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Remove personal information (names, user folders, file names) from anything you paste or attach.
+  - type: input
+    id: version
+    attributes:
+      label: Shedly version
+      description: Settings → About.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press Win + R, type winver, press Enter.
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Apps
+        2. Select …
+        3. Click …
+  - type: dropdown
+    id: files
+    attributes:
+      label: Was anything removed that shouldn't have been?
+      options:
+        - "No"
+        - "Yes, and I restored it from History"
+        - "Yes, and I couldn't restore it"
+    validations:
+      required: true
