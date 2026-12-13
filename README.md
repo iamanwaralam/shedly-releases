@@ -37,12 +37,13 @@ Installers, release notes and checksums will appear on the [Releases page](https
 - Can clean weekly or monthly on its own, even while Shedly is closed.
 
 **Space**
-- **Storage:** what's using your disk, large and old files, and a review of your Downloads folder.
+- **Storage:** what's using your disk, large and old files, and a review of your Downloads folder. You can add your own folders on other drives inside the PC.
 - **Duplicates:** identical copies of the same file. One copy is always kept.
-- **Developer cleaner:** package caches (npm, Gradle, pip, Flutter and more) and old build folders, each with a risk label.
+- **Developer cleaner:** package caches (npm, Gradle, pip, Flutter, Electron and more) and old build folders, each with a risk label.
 - **Leftovers:** files from apps you removed long ago.
 
 **More**
+- **Updates:** see which apps have a newer version and update them through winget, Windows' own package manager.
 - **Startup:** see what starts with Windows, and turn items off.
 - **Browser extensions:** see what's installed in each browser.
 - **History:** undo any removal or clean.
@@ -50,7 +51,7 @@ Installers, release notes and checksums will appear on the [Releases page](https
 
 ## Safety
 
-- Everything goes to the Recycle Bin first. The one exception: in the Cleaner, you can choose to delete caches and temporary files permanently for a single run. The Recycle Bin stays the default.
+- Everything goes to the Recycle Bin first. The one exception: in the Cleaner and the Developer cleaner, you can choose to delete caches, temporary files and old build folders permanently for a single run. The Recycle Bin stays the default.
 - A leftover is suggested only when two separate signs link it to the app.
 - Shared components, such as runtimes and Visual C++ libraries, are never ticked for you.
 - Windows system folders are never touched.
@@ -63,13 +64,13 @@ No registry cleaner, RAM booster, driver updater, "health score" or scary warnin
 
 ## Privacy
 
-Shedly collects no data about you or your PC. It goes online only to check a Pro license key.
+Shedly collects no data about you or your PC. Shedly itself goes online only to check a Pro license key. When you press Check for updates on the Updates screen, it asks winget, which goes online to look up newer versions.
 
 ## Free and Pro
 
-Free includes the app list, single uninstalls, the Cleaner, Storage, finding duplicates and leftovers, viewing startup items and extensions, and History for your last 5 removals.
+Free includes the app list, single uninstalls, the Cleaner, Storage, finding duplicates and leftovers, viewing startup items, extensions and available updates, and History for your last 5 removals.
 
-Pro adds removing several apps at once, deeper leftover checks, the unused-apps view, scheduled cleaning, and removing duplicates, old leftovers and developer caches. It also adds turning startup items off, saving and comparing app lists, and full History.
+Pro adds removing several apps at once, deeper leftover checks, the unused-apps view, scheduled cleaning, and removing duplicates, old leftovers and developer caches, and installing app updates. It also adds turning startup items off, saving and comparing app lists, and full History.
 
 Pro is a one-time purchase with no subscription. Pricing will be announced at launch.
 
