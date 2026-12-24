@@ -12,7 +12,7 @@ This repository holds Shedly's downloads, release notes and problem reports. She
 
 | Platform | Availability |
 | --- | --- |
-| macOS | **Free beta** ([Shedly 0.1.0 Mac beta 3](https://github.com/iamanwaralam/shedly-releases/releases/tag/mac-beta-3)) |
+| macOS | **Free beta** ([Shedly 0.1.0 Mac beta 4](https://github.com/iamanwaralam/shedly-releases/releases/tag/mac-beta-4)) |
 | Windows | First release in testing |
 | Linux | Planned, free |
 
